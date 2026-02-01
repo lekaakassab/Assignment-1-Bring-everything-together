@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Cat Sitter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>CAT SITTER</h1>
+
+<p>We take care of your cat while you are away</p>
+
+<input type="text" id="catName" placeholder="Cat name">
+<input type="number" id="catAge" placeholder="Cat age">
+
+<select id="days">
+  <option value="Weekdays">Weekdays</option>
+  <option value="Weekend">Weekend</option>
+</select>
+
+
+
+<button id="btn">Add booking</button>
+
+<p id="error"></p>
+
+<table border="1">
+  <thead>
+    <tr>
+      <th>#</th>
+      <th>Name</th>
+      <th>Age</th>
+      <th>Day</th>
+    </tr>
+  </thead>
+
+  <tbody id="tableBody">
+  </tbody>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>
